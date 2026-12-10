@@ -13,14 +13,6 @@
 		<link rel="stylesheet" href="css/page.css" />
 		<link rel="stylesheet" href="css/min.css" />
 		<noscript><link rel="stylesheet" href="css/noscript.css" /></noscript>
-		<!-- Global site tag (gtag.js) - Google Analytics -->
-                <script async src="https://www.googletagmanager.com/gtag/js?id=G-6J1FW0PGJY"></script>
-                <script>
-                        window.dataLayer = window.dataLayer || [];
-                        function gtag(){dataLayer.push(arguments);}
-                        gtag('js', new Date());
-                        gtag('config', 'G-6J1FW0PGJY');
-                </script>
 	</head>
 	<body class="is-loading">
 		<div id="wrapper">
@@ -57,9 +49,16 @@
 
 				<ul class="credit copyright">
 					<li>Design by <a href="https://html5up.net">HTML5UP</a></li>
+					<li><a href="#" id="consent-settings">Cookie settings</a></li>
 				</ul>
 			</footer>
 		</div>
+		<div id="consent" role="region" aria-label="Cookie consent" hidden>
+			<p>May I use Google Analytics cookies to count visits to this site?</p>
+			<button type="button" id="consent-accept">Accept</button>
+			<button type="button" id="consent-decline">Decline</button>
+		</div>
+		<script src="js/consent.js"></script>
 		<script>
 			if ('addEventListener' in window) {
 				window.addEventListener('load', function() { document.body.className = document.body.className.replace(/\bis-loading\b/, ''); });
