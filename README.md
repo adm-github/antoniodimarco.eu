@@ -1,4 +1,4 @@
-# antoniodimar.co
+# antoniodimarco.eu
 Personal website
 
 # Development
