@@ -5,14 +5,16 @@
 		<title>antoniodimarco.eu</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="description" content="">
-		<meta name="author" content="">
-		<meta name="generator" content="Hugo 0.60.1" />
-		<link rel="icon" href="images/favicon.ico" type="image/x-icon" sizes="16x16 32x32" />
-		<link rel="stylesheet" href="css/main.css" />
-		<link rel="stylesheet" href="css/page.css" />
-		<link rel="stylesheet" href="css/min.css" />
-		<noscript><link rel="stylesheet" href="css/noscript.css" /></noscript>
+		<meta name="description" content="Antonio Di Marco, Director of Engineering at Adevinta, based in Barcelona.">
+		<meta property="og:title" content="Antonio Di Marco">
+		<meta property="og:description" content="Director of Engineering at Adevinta, based in Barcelona.">
+		<meta property="og:type" content="website">
+		<meta property="og:url" content="https://antoniodimarco.eu/">
+		<meta property="og:image" content="https://antoniodimarco.eu/images/me_circle.png">
+		<meta name="theme-color" content="#f3f6f7">
+		<link rel="icon" href="images/favicon.ico" type="image/x-icon" sizes="16x16 32x32">
+		<link rel="preload" href="fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+		<link rel="stylesheet" href="css/style.css">
 		<!-- Global site tag (gtag.js) - Google Analytics -->
 		<script async src="https://www.googletagmanager.com/gtag/js?id=G-6J1FW0PGJY"></script>
 		<script>
@@ -22,50 +24,34 @@
 			gtag('config', 'G-6J1FW0PGJY');
 		</script>
 	</head>
-	<body class="is-loading">
-		<div id="wrapper">
-			<section id="main">
-				<header>
-					<span class="avatar"><img src="images/me_circle.png" alt="avatar" height="130" width="130" ></span>
-					<h1 class="name">Antonio Di Marco</h1>
-					<h5 class=location>Lives in Barcelona, Spain</h5>
-					<h2 class="position">Director of Engineering @ <a href="https://www.adevinta.com">Adevinta</a></h2>
-					<ul>
-						<li>Amateur sailor</li>
-						<li>AI enthusiast</li>
-						<li>Building <a href="https://syden.app" target="_blank">Syden</a>, a packing list app</li>
-					</ul>
-
-					<span class="biography">See you at <a href="https://fosdem.org">Fosdem</a></span>
-				</header>
-				<footer>
-					<ul class="icons">
-						<li><a href="https://linkedin.com/in/antoniodimarco" class="fa-linkedin" target="_blank">LinkedIn</a></li>
-						<li><a href="https://www.instagram.com/a_d_m_insta/" class="fa-instagram" target="_blank">Instagram</a></li>
-						<li><a href="https://github.com/adm-github" class="fa-github" target="_blank">Github</a></li>
-					</ul>
+	<body>
+		<main>
+			<div class="sky">
+				<div class="wrap">
+					<header class="intro">
+						<h1>Antonio Di&nbsp;Marco</h1>
+						<p class="role">Director of Engineering at <a href="https://www.adevinta.com">Adevinta</a></p>
+					</header>
+					<img class="porthole" src="images/me_circle.webp" alt="Antonio smiling aboard a sailing boat" width="452" height="472">
+				</div>
+			</div>
+			<div class="sea">
+				<div class="wrap about">
+					<p>Lives in Barcelona, Spain. Amateur sailor and AI enthusiast.</p>
+					<p>Building <a href="https://syden.app" target="_blank" rel="noopener">Syden</a>, a packing list app.</p>
+					<p class="fosdem">See you at <a href="https://fosdem.org">Fosdem</a></p>
+					<nav aria-label="Profiles">
+						<ul>
+							<li><a href="https://linkedin.com/in/antoniodimarco" target="_blank" rel="noopener">LinkedIn</a></li>
+							<li><a href="https://github.com/adm-github" target="_blank" rel="noopener">GitHub</a></li>
+							<li><a href="https://www.instagram.com/a_d_m_insta/" target="_blank" rel="noopener">Instagram</a></li>
+						</ul>
+					</nav>
+				</div>
+				<footer class="wrap">
+					&copy; Antonio Di Marco, <a href="https://creativecommons.org/licenses/by-sa/4.0/legalcode">CC-BY-SA-4.0</a>
 				</footer>
-			</section>
-			<footer id="footer">
-				<ul class="copyright">
-					<li>&copy; 
-						Antonio Di Marco
-					</li>
-					<li>
-						<a href="https://creativecommons.org/licenses/by-sa/4.0/legalcode">CC-BY-SA-4.0</a>
-					</li>
-				</ul>
-
-				<ul class="credit copyright">
-					<li>Design by <a href="https://html5up.net">HTML5UP</a></li>
-				</ul>
-			</footer>
-		</div>
-		<script>
-			if ('addEventListener' in window) {
-				window.addEventListener('load', function() { document.body.className = document.body.className.replace(/\bis-loading\b/, ''); });
-				document.body.className += (navigator.userAgent.match(/(MSIE|rv:11\.0)/) ? ' is-ie' : '');
-			}
-		</script>
+			</div>
+		</main>
 	</body>
 </html>
