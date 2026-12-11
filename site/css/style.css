@@ -1,0 +1,142 @@
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("../fonts/bricolage-grotesque.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+/* The page is the view in the photo: sky, horizon, sea. */
+:root {
+  --sky-high: #f3f6f7;
+  --sky-low: #d5e3ec;
+  --sea-near: #255270;
+  --sea-deep: #10283d;
+  --ink: #0f2238;
+  --foam: #f3f6f7;
+  --spray: #b4cbda;
+  --lens: #c8392f;      /* the sunglasses */
+  --lens-light: #ff9d8f;
+
+  --photo: clamp(15rem, 32vw, 26rem);
+  /* me_circle is 452x472 and its horizon sits 67.4% of the way down */
+  --below-horizon: calc(var(--photo) * 472 / 452 * 0.326);
+  --gutter: clamp(1.5rem, 6vw, 4rem);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { background: var(--sea-deep); }
+
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  font: 400 1.125rem/1.55 "Bricolage Grotesque", system-ui, sans-serif;
+}
+
+main { flex: 1; display: flex; flex-direction: column; }
+
+.sky {
+  flex: 3 0 auto;
+  display: flex;
+  align-items: flex-end;
+  background: linear-gradient(var(--sky-high), var(--sky-low));
+  color: var(--ink);
+}
+
+.sea {
+  flex: 2 0 auto;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(var(--sea-near), var(--sea-deep) 70%);
+  color: var(--foam);
+}
+
+.wrap {
+  width: 100%;
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.sky .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2rem;
+  align-items: end;
+  padding-top: 2rem;
+}
+
+.intro { padding-bottom: 1.75rem; }
+
+h1 {
+  font-size: clamp(3.25rem, 9vw, 7rem);
+  font-weight: 750;
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.5rem;
+}
+
+.role {
+  font-size: clamp(1.25rem, 2.2vw, 1.6rem);
+  line-height: 1.35;
+}
+
+.porthole {
+  display: block;
+  width: var(--photo);
+  height: auto;
+  position: relative;
+  top: var(--below-horizon);
+  margin-top: calc(-1 * var(--below-horizon));
+}
+
+.sea .about { padding-top: 2rem; padding-bottom: 3rem; }
+
+.about p { max-width: 32rem; }
+.about .fosdem { margin-top: 1.25rem; color: var(--spray); }
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  list-style: none;
+  margin-top: 2rem;
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+a {
+  color: inherit;
+  text-decoration-line: underline;
+  text-decoration-color: var(--lens);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+
+.sea a { text-decoration-color: var(--lens-light); }
+.sky a:hover { color: var(--lens); }
+.sea a:hover { color: var(--lens-light); }
+
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+
+footer {
+  margin-top: auto;
+  padding-top: 1rem;
+  padding-bottom: 1.5rem;
+  font-size: 0.85rem;
+  color: var(--spray);
+}
+
+footer a { text-decoration-thickness: 1px; }
+
+@media (max-width: 46rem) {
+  :root { --photo: min(78vw, 20rem); }
+
+  .sky .wrap { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .intro { padding-bottom: 0; }
+  .porthole { justify-self: center; }
+  .sea .about { padding-top: calc(var(--below-horizon) + 1.5rem); }
+  nav ul { gap: 0.5rem 1.25rem; font-size: 1.15rem; }
+}
